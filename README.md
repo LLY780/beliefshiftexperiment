@@ -13,5 +13,3 @@ Use shift.py to run the experiment
 
 Use analyze.py to create statistics
 
-## Disclaimer
-This is a WIP and may contain inaccurate details
